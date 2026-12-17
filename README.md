@@ -1,49 +1,81 @@
 # Hi, I'm Daniel 👋
 
-I'm a software development learner focused on building practical applications, strengthening my programming skills, and turning ideas into working projects.
+### Python Developer in Training | Backend Development | Data & AI
 
-I learn by building — from Python scripts and data projects to APIs and AI-powered tools.
+I'm a software development learner focused on building practical applications, solving real-world problems, and continuously improving my programming skills.
 
-## About me
+I believe in learning by building. From Python automation and data analysis to REST APIs and AI-powered applications, I'm turning what I learn into projects that demonstrate my growth.
 
-- 🐍 Building with Python and improving my problem-solving skills.
-- ⚡ Learning JavaScript and working with APIs.
-- 🚀 Developing backend applications with FastAPI.
+## 🚀 About Me
+
+- 🐍 Building practical applications with Python.
+- ⚡ Learning JavaScript and frontend fundamentals.
+- 🔧 Developing backend APIs using FastAPI.
 - 📊 Exploring data analysis and machine learning.
-- 🤖 Interested in AI-powered applications and automation.
-- 🧰 Using Git and GitHub to document, manage, and share my work.
+- 🤖 Interested in AI, automation, and intelligent applications.
+- 🌱 Improving through hands-on projects and consistent practice.
+- 🧰 Using Git and GitHub to document and share my development journey.
 
-## Tech stack
+## 🛠️ Tech Stack
 
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Backend:** FastAPI
-- **Tools:** Git, GitHub, VS Code
+**Languages**
+- Python
+- JavaScript
+- HTML
+- CSS
 
-## Featured projects
+**Backend & APIs**
+- FastAPI
+- REST APIs
+- Pydantic
 
-A few projects I'm building and learning from:
+**Tools**
+- Git & GitHub
+- VS Code
+- Uvicorn
 
-1. **[API Dashboard](https://github.com/DanOdhiambo5/API-DASHBOARD)**  
-   A FastAPI project with endpoints for listing sample services and summarising their status and protocols.
+## ⭐ Featured Projects
 
-2. **[Dairy Yield Predictor](https://github.com/DanOdhiambo5/DAIRY-YIELD-PREDICTOR)**  
-   A Python project exploring dairy-yield prediction using sample data.
+### [API Dashboard](https://github.com/DanOdhiambo5/API-DASHBOARD)
+A FastAPI application for managing sample API services, checking their status, filtering online services, and handling service lookups.
 
-3. **[Farm Data Analysis](https://github.com/DanOdhiambo5/FARM-DATA-ANALYSIS)**  
-   A project focused on analysing and summarising farm-related data.
+**Tech:** Python, FastAPI, REST APIs, Pydantic
 
-4. **[SMP Performance Coach](https://github.com/DanOdhiambo5/SMP-PERFORMANCE-COACH)**  
-   A Python project combining performance tracking with coaching-oriented logic.
+### [Dairy Yield Predictor](https://github.com/DanOdhiambo5/DAIRY-YIELD-PREDICTOR)
+A Python project exploring dairy production data and yield prediction through practical data-driven programming.
 
-## More projects
+**Tech:** Python, Data Analysis
 
-- **[30-Day Python Challenge](https://github.com/DanOdhiambo5/30-DAY-PYTHON-CHALLENGE-)** — A hands-on challenge where I practise Python, build small projects, and share my progress.
-- **[Step Movement Predictor](https://github.com/DanOdhiambo5/smp-tracker)** — A Python project that estimates a future step count using recent values.
+### [Farm Data Analysis](https://github.com/DanOdhiambo5/FARM-DATA-ANALYSIS)
+A project focused on processing, analysing, and summarising agricultural data to explore useful insights.
 
-## What I'm focused on now
+**Tech:** Python, Data Analysis
 
-I'm continuing my programming masterclass and building consistently through practical exercises and projects. My current focus is improving my Python skills, learning more about APIs and JavaScript, and developing useful applications with data and AI.
+### [SMP Performance Coach](https://github.com/DanOdhiambo5/SMP-PERFORMANCE-COACH)
+A Python project combining performance tracking and coaching-oriented logic to support performance improvement.
+
+**Tech:** Python
+
+## 📚 More Projects
+
+- [30-Day Python Challenge](https://github.com/DanOdhiambo5/30-DAY-PYTHON-CHALLENGE-) — Daily Python practice, exercises, and project development.
+- [Step Movement Predictor](https://github.com/DanOdhiambo5/smp-tracker) — A Python project that estimates future step counts using recent data.
+
+## 🎯 Current Learning Goals
+
+- Strengthening Python and problem-solving skills.
+- Building more advanced backend applications with FastAPI.
+- Improving JavaScript and API integration skills.
+- Exploring machine learning and AI application development.
+- Building projects that solve practical problems.
+
+## 📈 My Developer Journey
+
+I'm committed to learning consistently, building useful software, and growing into a developer capable of delivering practical solutions.
+
+Every project is another step forward.
 
 ---
 
-Thanks for stopping by! Feel free to explore my repositories.
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my development journey.
+
